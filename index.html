@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PPDB SMK Muhammadiyah 4 Yogyakarta - Formulir Pendaftaran</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="print.css" media="print">
+    <link rel="icon" href="https://smkmuh4-yog.sch.id/wp-content/uploads/2020/03/smkm4-new-revisi.png">
+</head>
+<body>
+
+    <!-- HALAMAN UTAMA -->
+    <div id="page-home" class="page active">
+        <div class="home-container">
+            <div class="home-header">
+                <img src="https://smkmuh4-yog.sch.id/wp-content/uploads/2020/03/smkm4-new-revisi.png" alt="Logo SMK Muh 4" class="home-logo">
+                <h1>PPDB Online</h1>
+                <h2>SMK Muhammadiyah 4 Yogyakarta</h2>
+                <p class="home-subtitle">Penerimaan Peserta Didik Baru</p>
+            </div>
+            <div class="home-actions">
+                <button class="btn btn-primary btn-lg" onclick="showPage('page-form')">
+                    📝 Daftar Sekarang
+                </button>
+                <button class="btn btn-secondary btn-lg" onclick="showPage('page-data')">
+                    📋 Lihat Data Pendaftar
+                </button>
+            </div>
+            <div class="home-info">
+                <div class="info-card">
+                    <h3>📍 Alamat</h3>
+                    <p>SMK Muhammadiyah 4 Yogyakarta</p>
+                </div>
+                <div class="info-card">
+                    <h3>📞 Kontak</h3>
+                    <p>Hubungi sekolah untuk informasi lebih lanjut</p>
+                </div>
+                <div class="info-card">
+                    <h3>🕐 Jadwal</h3>
+                    <p>Pendaftaran dibuka setiap hari kerja</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- HALAMAN FORMULIR -->
+    <div id="page-form" class="page">
+        <div class="form-wrapper">
+            <div class="no-print">
+                <button class="btn btn-back" onclick="showPage('page-home')">← Kembali</button>
+            </div>
+
+            <div class="form-container" id="printArea">
+                <!-- KOP SURAT -->
+<div class="kop-surat">
+    <div class="kop-logo">
+        <img src="https://smkmuh4-yog.sch.id/wp-content/uploads/2020/03/smkm4-new-revisi.png" alt="Logo SMK Muhammadiyah 4 Yogyakarta">
+    </div>
+    <div class="kop-text">
+        <h1>SMK MUHAMMADIYAH 4 YOGYAKARTA</h1>
+        <h2>PENERIMAAN PESERTA DIDIK BARU</h2>
+        <p class="kop-alamat">Jl. Mondorakan No. 727, Yogyakarta</p>
+        <p class="kop-kontak">Telp/WA : (0274) - 373956</p>
+    </div>
+</div>
+<hr class="kop-line">
+
+<h3 class="form-title">FORMULIR PENDAFTARAN</h3>
+
+                <form id="formPendaftaran">
+                    <table class="form-table">
+                        <tr>
+                            <td class="label-cell">1.</td>
+                            <td class="label-cell">Nama Lengkap</td>
+                            <td class="colon-cell">:</td>
+                            <td class="input-cell">
+                                <input type="text" name="nama_lengkap" id="nama_lengkap" required class="form-input">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="label-cell">2.</td>
+                            <td class="label-cell">Nama Panggilan</td>
+                            <td class="colon-cell">:</td>
+                            <td class="input-cell">
+                                <input type="text" name="nama_panggilan" id="nama_panggilan" class="form-input">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="label-cell">3.</td>
+                            <td class="label-cell">Jenis Kelamin</td>
+                            <td class="colon-cell">:</td>
+                            <td class="input-cell">
+                                <select name="jenis_kelamin" id="jenis_kelamin" class="form-input">
+                                    <option value="">-- Pilih --</option>
+                                    <option value="Laki-laki">Laki-laki</option>
+                                    <option value="Perempuan">Perempuan</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="label-cell">4.</td>
+                            <td class="label-cell">Tempat, Tanggal Lahir</td>
+                            <td class="colon-cell">:</td>
+                            <td class="input-cell input-double">
+                                <input type="text" name="tempat_lahir" id="tempat_lahir" placeholder="Tempat" class="form-input form-input-half">
+                                <input type="date" name="tanggal_lahir" id="tanggal_lahir" class="form-input form-input-half">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="label-cell">5.</td>
+                            <td class="label-cell">Anak Ke-</td>
+                            <td class="colon-cell">:</td>
+                            <td class="input-cell">
+                                <input type="text" name="anak_ke" id="anak_ke" class="form-input">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="label-cell">6.</td>
+                            <td class="label-cell">Jumlah Saudara Kandung</td>
+                            <td class="colon-cell">:</td>
+                            <td class="input-cell">
+                                <input type="text" name="jumlah_saudara_kandung" id="jumlah_saudara_kandung" class="form-input">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="label-cell">7.</td>
+                            <td class="label-cell">Nama Orang Tua</td>
+                            <td class="colon-cell"></td>
+                            <td class="input-cell"></td>
+                        </tr>
+                        <tr>
+                            <td class="label-cell"></td>
+                            <td class="label-cell label-sub">a. Ayah</td>
+                            <td class="colon-cell">:</td>
+                            <td class="input-cell">
+                                <input type="text" name="nama_ayah" id="nama_ayah" class="form-input">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="label-cell"></td>
+                            <td class="label-cell label-sub">b. Ibu</td>
+                            <td class="colon-cell">:</td>
+                            <td class="input-cell">
+                                <input type="text" name="nama_ibu" id="nama_ibu" class="form-input">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="label-cell">8.</td>
+                            <td class="label-cell">Pekerjaan Orang Tua</td>
+                            <td class="colon-cell"></td>
+                            <td class="input-cell"></td>
+                        </tr>
+                        <tr>
+                            <td class="label-cell"></td>
+                            <td class="label-cell label-sub">a. Ayah</td>
+                            <td class="colon-cell">:</td>
+                            <td class="input-cell">
+                                <input type="text" name="pekerjaan_ayah" id="pekerjaan_ayah" class="form-input">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="label-cell"></td>
+                            <td class="label-cell label-sub">b. Ibu</td>
+                            <td class="colon-cell">:</td>
+                            <td class="input-cell">
+                                <input type="text" name="pekerjaan_ibu" id="pekerjaan_ibu" class="form-input">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="label-cell">9.</td>
+                            <td class="label-cell">Alamat Rumah</td>
+                            <td class="colon-cell"></td>
+                            <td class="input-cell"></td>
+                        </tr>
+                        <tr>
+                            <td class="label-cell"></td>
+                            <td class="label-cell label-sub">Jalan</td>
+                            <td class="colon-cell">:</td>
+                            <td class="input-cell">
+                                <input type="text" name="alamat_jalan" id="alamat_jalan" class="form-input">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="label-cell"></td>
+                            <td class="label-cell label-sub">Desa / Kelurahan</td>
+                            <td class="colon-cell">:</td>
+                            <td class="input-cell">
+                                <input type="text" name="alamat_desa_kelurahan" id="alamat_desa_kelurahan" class="form-input">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="label-cell"></td>
+                            <td class="label-cell label-sub">Kecamatan</td>
+                            <td class="colon-cell">:</td>
+                            <td class="input-cell">
+                                <input type="text" name="alamat_kecamatan" id="alamat_kecamatan" class="form-input">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="label-cell"></td>
+                            <td class="label-cell label-sub">Kab. / Provinsi</td>
+                            <td class="colon-cell">:</td>
+                            <td class="input-cell">
+                                <input type="text" name="alamat_kab_provinsi" id="alamat_kab_provinsi" class="form-input">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="label-cell"></td>
+                            <td class="label-cell label-sub">No. Telp</td>
+                            <td class="colon-cell">:</td>
+                            <td class="input-cell">
+                                <input type="text" name="no_telp" id="no_telp" class="form-input">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="label-cell">10.</td>
+                            <td class="label-cell">Nama Sekolah</td>
+                            <td class="colon-cell">:</td>
+                            <td class="input-cell">
+                                <input type="text" name="nama_sekolah_asal" id="nama_sekolah_asal" class="form-input">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="label-cell"></td>
+                            <td class="label-cell label-sub">Kelas</td>
+                            <td class="colon-cell">:</td>
+                            <td class="input-cell">
+                                <input type="text" name="kelas" id="kelas" class="form-input">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="label-cell"></td>
+                            <td class="label-cell label-sub">Alamat Sekolah</td>
+                            <td class="colon-cell">:</td>
+                            <td class="input-cell">
+                                <input type="text" name="alamat_sekolah" id="alamat_sekolah" class="form-input">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="label-cell">11.</td>
+                            <td class="label-cell">Rincian Biaya</td>
+                            <td class="colon-cell"></td>
+                            <td class="input-cell"></td>
+                        </tr>
+                        <tr>
+                            <td class="label-cell"></td>
+                            <td class="label-cell label-sub">a. Pendaftaran</td>
+                            <td class="colon-cell">:</td>
+                            <td class="input-cell">
+                                <input type="text" name="biaya_pendaftaran" id="biaya_pendaftaran" class="form-input">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="label-cell"></td>
+                            <td class="label-cell label-sub">b. Infaq bulanan</td>
+                            <td class="colon-cell">:</td>
+                            <td class="input-cell">
+                                <input type="text" name="infaq_bulanan" id="infaq_bulanan" class="form-input">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="label-cell"></td>
+                            <td class="label-cell label-sub">c. Uang makan /bln</td>
+                            <td class="colon-cell">:</td>
+                            <td class="input-cell">
+                                <input type="text" name="uang_makan_bln" id="uang_makan_bln" class="form-input">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="label-cell"></td>
+                            <td class="label-cell label-sub">d. Titip uang jajan /bln</td>
+                            <td class="colon-cell">:</td>
+                            <td class="input-cell">
+                                <input type="text" name="titip_uang_jajan_bln" id="titip_uang_jajan_bln" class="form-input">
+                            </td>
+                        </tr>
+                    </table>
+
+                    <!-- TANGGAL & TANDA TANGAN -->
+                    <div class="tanggal-section">
+                        <p>..................., ............................ 20.....</p>
+                    </div>
+
+                    <div class="ttd-section">
+                        <div class="ttd-left">
+                            <p>Orang Tua / Wali</p>
+                            <br><br><br><br>
+                            <p>( ........................................ )</p>
+                        </div>
+                        <div class="ttd-center">
+                            <div class="foto-box">
+                                <p>FOTO</p>
+                                <p>3 X 4</p>
+                                <input type="file" id="fotoInput" accept="image/*" class="no-print foto-input-file">
+                                <img id="fotoPreview" class="foto-preview" style="display:none;">
+                            </div>
+                        </div>
+                        <div class="ttd-right">
+                            <p>Kepala SMK Muh 4 Yogyakarta</p>
+                            <br><br><br><br>
+                            <p>( ........................................ )</p>
+                        </div>
+                    </div>
+
+                    <!-- TOMBOL AKSI -->
+                    <div class="form-actions no-print">
+                        <button type="submit" class="btn btn-primary">💾 Simpan Data</button>
+                        <button type="button" class="btn btn-success" onclick="printFormulir()">🖨️ Cetak Formulir</button>
+                        <button type="reset" class="btn btn-danger">🗑️ Reset</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- HALAMAN DATA PENDAFTAR -->
+    <div id="page-data" class="page">
+        <div class="data-wrapper">
+            <button class="btn btn-back" onclick="showPage('page-home')">← Kembali</button>
+            <h2 class="data-title">📋 Data Pendaftar PPDB</h2>
+            <div class="data-toolbar">
+                <input type="text" id="searchInput" placeholder="🔍 Cari nama pendaftar..." oninput="searchData()">
+                <button class="btn btn-primary" onclick="loadData()">🔄 Refresh</button>
+            </div>
+            <div class="table-responsive">
+                <table class="data-table" id="dataTable">
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Nama Lengkap</th>
+                            <th>Jenis Kelamin</th>
+                            <th>TTL</th>
+                            <th>Nama Ayah</th>
+                            <th>Nama Ibu</th>
+                            <th>No. Telp</th>
+                            <th>Sekolah Asal</th>
+                            <th>Tanggal Daftar</th>
+                            <th>Aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody id="dataBody">
+                        <tr>
+                            <td colspan="10" class="text-center">Memuat data...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL DETAIL -->
+    <div id="modalDetail" class="modal" style="display:none;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Detail Pendaftar</h3>
+                <span class="modal-close" onclick="closeModal()">&times;</span>
+            </div>
+            <div class="modal-body" id="modalBody">
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-success" onclick="printDetail()">🖨️ Cetak</button>
+                <button class="btn btn-danger" onclick="closeModal()">Tutup</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- LOADING OVERLAY -->
+    <div id="loadingOverlay" class="loading-overlay" style="display:none;">
+        <div class="spinner"></div>
+        <p>Menyimpan data...</p>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div id="toast" class="toast" style="display:none;"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
