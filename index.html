@@ -13,42 +13,231 @@
     <!-- ========================================== -->
     <!-- HALAMAN UTAMA -->
     <!-- ========================================== -->
-    <div id="page-home" class="page active">
-        <div class="home-container">
-            <div class="home-header">
-                <img src="https://smkmuh4-yog.sch.id/wp-content/uploads/2020/03/smkm4-new-revisi.png" alt="Logo" class="home-logo">
-                <h1>PPDB Online</h1>
-                <h2>SMK Muhammadiyah 4 Yogyakarta</h2>
-                <p class="home-subtitle">Penerimaan Peserta Didik Baru</p>
+   <!-- ========================================== -->
+<!-- HALAMAN UTAMA - REDESIGN -->
+<!-- ========================================== -->
+<div id="page-home" class="page active">
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                Pendaftaran Tahun Ajaran 2025/2026 Dibuka
             </div>
-            <div class="home-actions">
-                <button class="btn btn-primary btn-lg" onclick="showPage('page-form')">
-                    📝 Daftar Sekarang
+            <h1 class="hero-title">
+                Wujudkan Masa Depan<br>
+                <span class="hero-highlight">Bersama Kami</span>
+            </h1>
+            <p class="hero-desc">
+                Penerimaan Peserta Didik Baru SMK Muhammadiyah 4 Yogyakarta. 
+                Daftar online, mudah, cepat, dan praktis langsung dari rumah.
+            </p>
+            <div class="hero-actions">
+                <button class="btn-hero btn-hero-primary" onclick="showPage('page-form')">
+                    <span>Daftar Sekarang</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
                 </button>
-                <button class="btn btn-secondary btn-lg" onclick="showPage('page-login')">
-                    🔐 Login
-                </button>
-                <button class="btn btn-warning btn-lg" onclick="showPage('page-data')">
-                    📋 Data Pendaftar
+                <button class="btn-hero btn-hero-outline" onclick="showPage('page-login')">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4M10 17l5-5-5-5M15 12H3"/>
+                    </svg>
+                    <span>Login Peserta</span>
                 </button>
             </div>
-            <div class="home-info">
-                <div class="info-card">
-                    <h3>📍 Alamat</h3>
-                    <p>Jl. Mondorakan No. 727, Yogyakarta</p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-icon">🎓</div>
+                    <div class="stat-info">
+                        <div class="stat-num">500+</div>
+                        <div class="stat-label">Alumni Sukses</div>
+                    </div>
                 </div>
-                <div class="info-card">
-                    <h3>📞 Kontak</h3>
-                    <p>Telp/WA: (0274) - 373956</p>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <div class="stat-icon">📚</div>
+                    <div class="stat-info">
+                        <div class="stat-num">A</div>
+                        <div class="stat-label">Akreditasi</div>
+                    </div>
                 </div>
-                <div class="info-card">
-                    <h3>📋 Alur Pendaftaran</h3>
-                    <p>1. Isi Formulir → 2. Dapat Username & Password → 3. Login → 4. Lengkapi Biaya → 5. Cetak</p>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <div class="stat-icon">⭐</div>
+                    <div class="stat-info">
+                        <div class="stat-num">25+</div>
+                        <div class="stat-label">Tahun Berdiri</div>
+                    </div>
                 </div>
             </div>
         </div>
-    </div>
+        <div class="hero-visual">
+            <div class="logo-circle">
+                <img src="https://smkmuh4-yog.sch.id/wp-content/uploads/2020/03/smkm4-new-revisi.png" alt="Logo SMK Muh 4">
+            </div>
+            <div class="float-card float-card-1">
+                <span class="float-icon">✅</span>
+                <div>
+                    <div class="float-title">Daftar Online</div>
+                    <div class="float-sub">Mudah & Cepat</div>
+                </div>
+            </div>
+            <div class="float-card float-card-2">
+                <span class="float-icon">📋</span>
+                <div>
+                    <div class="float-title">Formulir Digital</div>
+                    <div class="float-sub">Bisa Cetak Sendiri</div>
+                </div>
+            </div>
+            <div class="float-card float-card-3">
+                <span class="float-icon">🔐</span>
+                <div>
+                    <div class="float-title">Akun Pribadi</div>
+                    <div class="float-sub">Edit Kapan Saja</div>
+                </div>
+            </div>
+        </div>
+    </section>
 
+    <!-- TIMELINE ALUR PENDAFTARAN -->
+    <section class="section-alur">
+        <div class="section-header-home">
+            <div class="section-tag">📋 Alur Pendaftaran</div>
+            <h2 class="section-title-home">4 Langkah Mudah Mendaftar</h2>
+            <p class="section-subtitle">Ikuti tahapan berikut untuk menjadi bagian dari keluarga besar SMK Muhammadiyah 4 Yogyakarta</p>
+        </div>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-number">1</div>
+                <div class="timeline-content">
+                    <div class="timeline-icon">📝</div>
+                    <h3>Isi Formulir</h3>
+                    <p>Lengkapi data diri pada formulir pendaftaran online dengan benar dan teliti.</p>
+                </div>
+            </div>
+            <div class="timeline-line"></div>
+            <div class="timeline-item">
+                <div class="timeline-number">2</div>
+                <div class="timeline-content">
+                    <div class="timeline-icon">🔑</div>
+                    <h3>Dapatkan Akun</h3>
+                    <p>Sistem akan memberikan username & password otomatis. Mohon disimpan baik-baik.</p>
+                </div>
+            </div>
+            <div class="timeline-line"></div>
+            <div class="timeline-item">
+                <div class="timeline-number">3</div>
+                <div class="timeline-content">
+                    <div class="timeline-icon">💰</div>
+                    <h3>Login & Lengkapi</h3>
+                    <p>Login menggunakan akun untuk melengkapi rincian biaya dan edit data jika perlu.</p>
+                </div>
+            </div>
+            <div class="timeline-line"></div>
+            <div class="timeline-item">
+                <div class="timeline-number">4</div>
+                <div class="timeline-content">
+                    <div class="timeline-icon">🖨️</div>
+                    <h3>Cetak Formulir</h3>
+                    <p>Cetak formulir lengkap dan serahkan ke sekolah saat verifikasi data.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KEUNGGULAN -->
+    <section class="section-features">
+        <div class="section-header-home">
+            <div class="section-tag">⭐ Keunggulan</div>
+            <h2 class="section-title-home">Mengapa Pilih Kami?</h2>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon-wrap">
+                    <div class="feature-icon">🏆</div>
+                </div>
+                <h3>Akreditasi A</h3>
+                <p>Sekolah terakreditasi A dengan kualitas pendidikan terjamin dan diakui secara nasional.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon-wrap">
+                    <div class="feature-icon">👨‍🏫</div>
+                </div>
+                <h3>Guru Berkualitas</h3>
+                <p>Tenaga pengajar profesional, berpengalaman, dan berdedikasi tinggi membimbing siswa.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon-wrap">
+                    <div class="feature-icon">🔬</div>
+                </div>
+                <h3>Fasilitas Lengkap</h3>
+                <p>Laboratorium modern, perpustakaan, dan sarana olahraga untuk mendukung pembelajaran.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon-wrap">
+                    <div class="feature-icon">💼</div>
+                </div>
+                <h3>Lulusan Siap Kerja</h3>
+                <p>Kurikulum link & match dengan dunia industri, lulusan siap bekerja atau melanjutkan kuliah.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- INFO KONTAK -->
+    <section class="section-contact">
+        <div class="contact-card">
+            <div class="contact-left">
+                <h2>Punya Pertanyaan?</h2>
+                <p>Tim PPDB siap membantu Anda dengan informasi lengkap seputar pendaftaran.</p>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <div class="contact-label">Alamat</div>
+                            <div class="contact-value">Jl. Mondorakan No. 727, Yogyakarta</div>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <div class="contact-label">Telepon / WhatsApp</div>
+                            <div class="contact-value">(0274) - 373956</div>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🌐</div>
+                        <div>
+                            <div class="contact-label">Website</div>
+                            <div class="contact-value">smkmuh4-yog.sch.id</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-right">
+                <div class="cta-box">
+                    <div class="cta-icon">🎯</div>
+                    <h3>Siap Daftar?</h3>
+                    <p>Mulai perjalanan pendidikanmu sekarang juga!</p>
+                    <button class="btn-hero btn-hero-primary" onclick="showPage('page-form')">
+                        Mulai Daftar
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="home-footer">
+        <p>© 2025 SMK Muhammadiyah 4 Yogyakarta. All rights reserved.</p>
+        <p class="footer-sub">Sistem PPDB Online - Versi 1.0</p>
+    </footer>
+</div>
     <!-- ========================================== -->
     <!-- HALAMAN FORMULIR PENDAFTARAN (TANPA BIAYA) -->
     <!-- ========================================== -->
