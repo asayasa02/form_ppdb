@@ -1,32 +1,22 @@
-/* ============================================ */
-/* ===== PRINT STYLES - PROPORSIONAL A4 ====== */
-/* ============================================ */
-
 @media print {
-    /* ===== Page Setup A4 ===== */
+    /* ===== PAGE SETUP ===== */
     @page {
         size: A4 portrait;
-        margin: 1.5cm 1.5cm;
+        margin: 1.2cm 1.5cm;
     }
 
-    /* ===== Sembunyikan elemen tidak perlu ===== */
-.no-print,
-.btn,
-.form-actions,
-.btn-back,
-.foto-input-file,
-#page-home,
-#page-data,
-.loading-overlay,
-.toast,
-.modal,
-.modal-header,
-.modal-footer,
-.modal-close {
+    /* ===== SEMBUNYIKAN ELEMEN UI ===== */
+    .no-print, .btn, .form-actions, .btn-back,
+#page-home, #page-form, #page-login, #page-dashboard, #page-data,
+#page-form .ttd-section, #page-form .tanggal-section, 
+#page-form .kop-surat, #page-form .form-title, #page-form .form-container,
+.loading-overlay, .toast, .popup-overlay,
+.dashboard-nav, .biaya-actions, .edit-actions,
+.section-header, .header-actions {
     display: none !important;
 }
 
-    /* ===== Reset warna ===== */
+    /* ===== RESET ===== */
     * {
         -webkit-print-color-adjust: exact !important;
         print-color-adjust: exact !important;
@@ -40,113 +30,18 @@
         padding: 0 !important;
         font-size: 10pt !important;
         color: #000 !important;
-        line-height: 1.3 !important;
+        line-height: 1.4 !important;
         font-family: 'Times New Roman', Times, serif !important;
     }
 
-    /* ============================================ */
-    /* ===== MODE 1: PRINT FORMULIR (page-form) == */
-    /* ============================================ */
-    
-    /* Saat body BUKAN .printing-modal, tampilkan form */
-    body:not(.printing-modal) .page {
-        display: none !important;
-    }
-    
-    body:not(.printing-modal) #page-form {
-        display: block !important;
-    }
-    
-    body:not(.printing-modal) .modal {
-        display: none !important;
-    }
-
-    /* ============================================ */
-    /* ===== MODE 2: PRINT MODAL DETAIL =========== */
-    /* ============================================ */
-    
-    /* Saat body PUNYA class .printing-modal, hanya modal yang muncul */
-    body.printing-modal .page,
-    body.printing-modal #page-form,
-    body.printing-modal #page-home,
-    body.printing-modal #page-data {
-        display: none !important;
-    }
-    
-    body.printing-modal .modal {
-        display: block !important;
-        position: static !important;
-        background: white !important;
-        padding: 0 !important;
+    /* ===== HANYA TAMPILKAN HALAMAN PRINT ===== */
+    .page { display: none !important; }
+    #page-print { 
+        display: block !important; 
         margin: 0 !important;
-        width: 100% !important;
-        height: auto !important;
-    }
-    
-    body.printing-modal .modal-content {
-        box-shadow: none !important;
-        max-height: none !important;
-        overflow: visible !important;
-        border: none !important;
-        border-radius: 0 !important;
-        max-width: 100% !important;
-        width: 100% !important;
-    }
-    
-    body.printing-modal .modal-header {
-        border-bottom: 2px solid #000 !important;
-        background: white !important;
-        padding: 0 0 8px 0 !important;
-        margin-bottom: 12px !important;
-        text-align: center !important;
-        display: block !important;
-    }
-    
-    body.printing-modal .modal-header h3 {
-        color: #000 !important;
-        font-size: 14pt !important;
-        text-align: center !important;
-        font-weight: bold !important;
-        text-decoration: underline !important;
-    }
-    
-    body.printing-modal .modal-body {
         padding: 0 !important;
     }
-    
-    body.printing-modal .detail-table {
-        width: 100% !important;
-        border-collapse: collapse !important;
-    }
-    
-    body.printing-modal .detail-table td {
-        padding: 3px 8px !important;
-        border-bottom: 1px dotted #999 !important;
-        font-size: 10pt !important;
-        color: #000 !important;
-        line-height: 1.4 !important;
-        vertical-align: top !important;
-    }
-    
-    body.printing-modal .detail-table td:first-child {
-        width: 35% !important;
-        font-weight: bold !important;
-        color: #000 !important;
-    }
-    
-    body.printing-modal .detail-table td:nth-child(2) {
-        width: 3% !important;
-    }
-    
-    body.printing-modal .modal-content,
-    body.printing-modal .detail-table {
-        page-break-inside: avoid !important;
-    }
 
-    /* ============================================ */
-    /* ===== STYLE FORMULIR (saat print form) ==== */
-    /* ============================================ */
-    
     .form-wrapper {
         padding: 0 !important;
         margin: 0 !important;
@@ -163,29 +58,37 @@
         width: 100% !important;
     }
 
-    /* KOP SURAT */
+    /* ============================================ */
+    /* ===== KOP SURAT - Logo Pojok Kiri Atas ==== */
+    /* ============================================ */
     .kop-surat {
         background: white !important;
         color: #000 !important;
         padding: 0 !important;
-        margin: 0 0 5px 0 !important;
+        margin: 0 0 4px 0 !important;
         display: table !important;
         width: 100% !important;
         table-layout: fixed !important;
+        border: none !important;
     }
 
     .kop-logo {
         display: table-cell !important;
-        width: 80px !important;
-        vertical-align: top !important;
+        width: 75px !important;
+        vertical-align: middle !important;
         text-align: left !important;
         padding: 0 !important;
+        background: white !important;
     }
 
     .kop-logo img {
-        width: 70px !important;
-        height: 70px !important;
+        width: 65px !important;
+        height: 65px !important;
         object-fit: contain !important;
+        background: white !important;
+        padding: 0 !important;
+        border: none !important;
+        border-radius: 0 !important;
         display: block !important;
     }
 
@@ -193,21 +96,25 @@
         display: table-cell !important;
         text-align: center !important;
         vertical-align: middle !important;
-        padding: 0 80px 0 0 !important;
+        padding: 0 75px 0 0 !important;
+        background: white !important;
     }
 
     .kop-text h1 {
-        font-size: 16pt !important;
+        font-size: 15pt !important;
         color: #000 !important;
         margin: 0 !important;
+        padding: 0 !important;
         font-weight: bold !important;
         line-height: 1.2 !important;
+        letter-spacing: 0.5px !important;
     }
 
     .kop-text h2 {
-        font-size: 13pt !important;
+        font-size: 12pt !important;
         color: #000 !important;
-        margin: 0 !important;
+        margin: 1px 0 0 0 !important;
+        padding: 0 !important;
         font-weight: bold !important;
         line-height: 1.2 !important;
     }
@@ -216,192 +123,223 @@
     .kop-kontak {
         font-size: 9pt !important;
         color: #000 !important;
-        margin: 2px 0 0 0 !important;
-        line-height: 1.3 !important;
+        margin: 1px 0 0 0 !important;
+        padding: 0 !important;
+        line-height: 1.2 !important;
+        font-weight: normal !important;
     }
 
+    /* ===== GARIS PEMISAH KOP ===== */
     .kop-line {
         display: block !important;
         border: none !important;
         border-top: 2px solid #000 !important;
         border-bottom: 1px solid #000 !important;
         height: 3px !important;
-        margin: 5px 0 10px 0 !important;
+        margin: 4px 0 8px 0 !important;
+        padding: 0 !important;
         width: 100% !important;
     }
 
+    /* ===== JUDUL FORMULIR ===== */
     .form-title {
         text-align: center !important;
         font-size: 12pt !important;
-        margin: 8px 0 12px 0 !important;
+        margin: 6px 0 10px 0 !important;
         color: #000 !important;
         font-weight: bold !important;
         text-decoration: underline !important;
         padding: 0 !important;
+        letter-spacing: 0.5px !important;
     }
 
-    .form-title::after {
-        display: none !important;
+    .form-title::after { 
+        display: none !important; 
     }
 
-    #formPendaftaran {
-        padding: 0 !important;
-        margin: 0 !important;
-    }
-
+    /* ============================================ */
+    /* ===== TABEL FORMULIR ====================== */
+    /* ============================================ */
     .form-table {
         width: 100% !important;
         border-collapse: collapse !important;
         border-spacing: 0 !important;
         margin: 0 !important;
+        table-layout: fixed !important;
     }
 
-    .form-table tr {
-        line-height: 1.5 !important;
+    .form-table tr { 
+        line-height: 1.4 !important;
+        page-break-inside: avoid !important;
+    }
+
+    .form-table td {
+        vertical-align: middle !important;
+        padding: 1px 3px !important;
+        border: none !important;
     }
 
     .label-cell, .colon-cell {
         font-size: 10pt !important;
         color: #000 !important;
         font-weight: normal !important;
-        padding: 2px 4px !important;
-        vertical-align: middle !important;
-        line-height: 1.4 !important;
+        background: white !important;
     }
 
-    .form-table tr td:first-child {
-        width: 25px !important;
+    /* Kolom 1: Nomor (1, 2, 3, dst) */
+    .form-table tr td:first-child { 
+        width: 22px !important; 
         text-align: right !important;
+        padding-right: 4px !important;
     }
 
-    .form-table tr td:nth-child(2) {
-        width: 180px !important;
+    /* Kolom 2: Label (Nama Lengkap, dst) */
+    .form-table tr td:nth-child(2) { 
+        width: 175px !important; 
         white-space: nowrap !important;
+        padding-right: 4px !important;
     }
 
-    .form-table tr td:nth-child(3) {
-        width: 12px !important;
+    /* Kolom 3: Titik dua (:) */
+    .form-table tr td:nth-child(3) { 
+        width: 10px !important;
+        text-align: center !important;
     }
 
-    .label-sub {
-        padding-left: 18px !important;
+    /* Kolom 4: Input value */
+    .form-table tr td:nth-child(4) {
+        width: auto !important;
+        padding-left: 4px !important;
     }
 
-    .input-cell {
-        padding: 2px !important;
+    /* Sub-label (a. Ayah, b. Ibu, dst) */
+    .label-sub { 
+        padding-left: 16px !important;
+        color: #000 !important;
     }
 
-    .form-input {
-        width: 100% !important;
+    /* ===== INPUT VALUE (Garis dotted) ===== */
+    .print-value {
         border: none !important;
         border-bottom: 1px dotted #000 !important;
-        border-radius: 0 !important;
-        padding: 1px 4px !important;
+        min-height: 16px !important;
+        padding: 0 4px 1px 4px !important;
+        margin: 0 !important;
         font-size: 10pt !important;
-        background: transparent !important;
         color: #000 !important;
-        font-family: 'Times New Roman', serif !important;
-        height: auto !important;
-        min-height: 18px !important;
+        font-family: 'Times New Roman', Times, serif !important;
+        display: block !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
         line-height: 1.4 !important;
-        outline: none !important;
+        background: white !important;
     }
 
-    select.form-input {
-        appearance: none !important;
-        -webkit-appearance: none !important;
-        background-image: none !important;
-    }
-
-    .input-double {
-        display: table !important;
+    /* ============================================ */
+    /* ===== SECTION TANGGAL ===================== */
+    /* ============================================ */
+    .tanggal-section {
+        text-align: right !important;
+        margin: 18px 0 8px 0 !important;
+        padding: 0 !important;
+        font-size: 10pt !important;
+        color: #000 !important;
+        display: block !important;
         width: 100% !important;
     }
 
-    .tanggal-section {
-        text-align: right !important;
-        margin: 15px 0 10px 0 !important;
-        font-size: 10pt !important;
+    .tanggal-section p {
+        margin: 0 !important;
+        padding: 0 !important;
         color: #000 !important;
+        font-size: 10pt !important;
     }
 
+    /* ============================================ */
+    /* ===== TANDA TANGAN ======================== */
+    /* ============================================ */
     .ttd-section {
         display: table !important;
         width: 100% !important;
         table-layout: fixed !important;
-        margin-top: 10px !important;
+        margin: 8px 0 0 0 !important;
         padding: 0 !important;
         background: white !important;
-        border-collapse: collapse !important;
+        border: none !important;
+        page-break-inside: avoid !important;
     }
 
-    .ttd-left,
-    .ttd-right,
+    .ttd-left, 
+    .ttd-right, 
     .ttd-center {
         display: table-cell !important;
         vertical-align: top !important;
-        padding: 5px !important;
+        padding: 4px !important;
         background: white !important;
         border: none !important;
         border-radius: 0 !important;
     }
 
-    .ttd-left,
-    .ttd-right {
-        width: 35% !important;
-        text-align: center !important;
+    .ttd-left, 
+    .ttd-right { 
+        width: 35% !important; 
+        text-align: center !important; 
     }
 
-    .ttd-center {
-        width: 30% !important;
-        text-align: center !important;
+    .ttd-center { 
+        width: 30% !important; 
+        text-align: center !important; 
     }
 
-    .ttd-left p,
-    .ttd-right p {
-        font-size: 10pt !important;
-        color: #000 !important;
-        margin: 0 0 2px 0 !important;
+    .ttd-left p, 
+    .ttd-right p { 
+        font-size: 10pt !important; 
+        color: #000 !important; 
+        margin: 0 !important;
+        padding: 0 !important;
         line-height: 1.4 !important;
     }
 
+    /* Spasi antara label dan tanda tangan */
+    .ttd-left br, 
+    .ttd-right br {
+        display: block !important;
+        line-height: 1.5 !important;
+        content: "" !important;
+    }
+
+    /* ===== KOTAK FOTO ===== */
     .foto-box {
-        width: 100px !important;
-        height: 130px !important;
+        width: 95px !important;
+        height: 120px !important;
         border: 1.5px solid #000 !important;
         border-radius: 0 !important;
-        background: white !important;
-        font-size: 10pt !important;
-        color: #000 !important;
-        position: relative !important;
-        overflow: hidden !important;
         margin: 0 auto !important;
+        padding: 0 !important;
         display: flex !important;
         flex-direction: column !important;
         justify-content: center !important;
         align-items: center !important;
+        font-size: 10pt !important;
+        color: #000 !important;
+        background: white !important;
     }
 
     .foto-box p {
         margin: 0 !important;
+        padding: 0 !important;
+        color: #000 !important;
+        font-size: 10pt !important;
         line-height: 1.4 !important;
     }
 
-    .foto-preview {
-        position: absolute !important;
-        top: 0 !important;
-        left: 0 !important;
-        width: 100% !important;
-        height: 100% !important;
-        object-fit: cover !important;
-        display: block !important;
-    }
-
-    /* Cegah page break */
-    .form-container,
-    .form-table,
+    /* ============================================ */
+    /* ===== CEGAH PAGE BREAK ==================== */
+    /* ============================================ */
+    .form-container, 
+    .form-table, 
     .ttd-section,
-    .modal-content {
+    .kop-surat {
         page-break-inside: avoid !important;
     }
 }
